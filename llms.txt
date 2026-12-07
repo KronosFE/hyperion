@@ -1,6 +1,6 @@
 # Kronos Fusion Energy — /hyperion
 
-> 308 pages. Design-and-simulation stage; open, no economics.
+> 308 pages. Pre-construction (construction begins Q2 2027); open, no economics.
 
 - [Activation and Waste Classification](https://kronosfusionenergy.com/hyperion/activation-and-waste.html): Neutrons make materials radioactive; low-activation material choices keep waste manageable and remote handling tractable
 - [Alpha Heating and Self-Heating](https://kronosfusionenergy.com/hyperion/alpha-heating.html): The 3.5 MeV alpha from each D-T reaction stays confined and heats the plasma; at Q_sci 3.076 alpha heating is a meaningf
